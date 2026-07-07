@@ -1,0 +1,36 @@
+﻿===============================================
+ CRYOFLASH SIMULATION REPORT
+===============================================
+
+Timestamp: 07/05/2026 15:04:30
+Simulation Type: Static Fire
+
+CONFIGURATION PROFILE:
+  Timestamp : 07/05/2026 15:04:30
+  N_tv : 3
+  P_geom : 0.25
+  P_fill : 0.05
+  P_flash : 0.05
+  Rocket Body : New Glenn
+  Engine Model : BE-4
+  Engine Cluster Shape : Hexagonal + Center
+  Cryopump Model : LOX HighFlow Turbopump
+  Cryopump Layout : Distributed
+  Fuel : LH2
+  Oxidizer : LOX
+  Last Simulation : STATIC FIRE SUCCESSFUL: No structural failure predicted.
+
+RESULTS:
+  P_trap           : 0.051161
+  P_spike          : NaN Pa
+  Hoop Stress      : NaN Pa
+  Allowable Stress : 300000000 Pa
+  Spike Allowable  : NaN Pa
+
+OUTCOME:
+  STATIC FIRE SUCCESSFUL: No structural failure predicted.
+
+===============================================
+ END OF REPORT
+===============================================
+
